@@ -1,0 +1,1 @@
+Hello, Welcome to Lab 1-2. There is no proper requirement for a journal for 1-1 or 1-2, so here is a rough cut.
